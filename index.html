@@ -3,11 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PolarBear UGC | Aerial & Movement Creator</title>
+    <title>PolerBear UGC | Ethereal Aerial & Movement Creator</title>
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
@@ -16,11 +16,12 @@
                 extend: {
                     colors: {
                         oat: '#E7D8C9',
-                        oatLight: '#FBF8F5',
+                        oatLight: '#FDFBF9',
                         periwinkle: '#C18EB2',
                         periwinkleSoft: '#AFC2CA',
                         dustyRose: '#975563',
                         buttermilk: '#E9C484',
+                        mistLavender: '#F4EFF6',
                         charcoal: '#2D2329'
                     },
                     fontFamily: {
@@ -33,68 +34,79 @@
     </script>
     <style>
         .aspect-vertical { aspect-ratio: 9 / 16; }
+        .ethereal-bg {
+            background: radial-gradient(circle at 20% 20%, rgba(209, 172, 203, 0.25), transparent 40%),
+                        radial-gradient(circle at 80% 60%, rgba(233, 196, 132, 0.2), transparent 40%),
+                        radial-gradient(circle at 50% 90%, rgba(175, 194, 202, 0.2), transparent 50%),
+                        #FDFBF9;
+        }
         .glass-card {
-            background: rgba(251, 248, 245, 0.7);
-            backdrop-filter: blur(10px);
-            border: 1px solid rgba(193, 142, 178, 0.2);
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 8px 32px 0 rgba(151, 85, 99, 0.05);
+        }
+        .ethereal-glow {
+            box-shadow: 0 0 25px rgba(193, 142, 178, 0.25);
         }
     </style>
 </head>
-<body class="bg-oatLight text-charcoal font-sans antialiased selection:bg-periwinkle selection:text-white">
+<body class="ethereal-bg text-charcoal font-sans antialiased selection:bg-periwinkle selection:text-white min-h-screen">
 
     <!-- NAVIGATION -->
-    <nav class="fixed top-0 left-0 w-full z-50 glass-card border-b border-oat">
+    <nav class="fixed top-0 left-0 w-full z-50 glass-card border-b border-white/60">
         <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="font-serif text-2xl font-semibold tracking-wide text-dustyRose">PolarBear UGC</a>
-            <div class="hidden md:flex space-x-8 text-sm font-medium">
+            <a href="#" class="font-serif text-2xl font-semibold tracking-wider text-dustyRose italic">PolerBear UGC ✨</a>
+            <div class="hidden md:flex space-x-8 text-xs font-light tracking-widest uppercase text-charcoal/80">
                 <a href="#about" class="hover:text-periwinkle transition">About</a>
                 <a href="#portfolio" class="hover:text-periwinkle transition">Portfolio</a>
                 <a href="#collabs" class="hover:text-periwinkle transition">Featured Work</a>
-                <a href="#services" class="hover:text-periwinkle transition">Services</a>
+                <a href="#testimonials" class="hover:text-periwinkle transition">Reviews</a>
             </div>
-            <a href="#contact" class="bg-dustyRose hover:bg-periwinkle text-white text-xs md:text-sm font-medium px-5 py-2.5 rounded-full transition shadow-sm">Work With Me</a>
+            <a href="#contact" class="bg-dustyRose/90 hover:bg-periwinkle text-white text-xs font-light tracking-wider px-6 py-2.5 rounded-full transition shadow-sm border border-white/40">Work With Me</a>
         </div>
     </nav>
 
     <!-- HERO SECTION -->
-    <section class="pt-32 pb-20 px-6 max-w-5xl mx-auto text-center">
+    <section class="pt-36 pb-20 px-6 max-w-5xl mx-auto text-center relative">
         <!-- Trust Badge -->
-        <div class="inline-flex items-center gap-2 bg-oat/60 border border-periwinkle/30 px-4 py-1.5 rounded-full text-xs md:text-sm text-dustyRose font-medium mb-8">
+        <div class="inline-flex items-center gap-2 bg-white/70 border border-periwinkle/30 px-5 py-2 rounded-full text-xs text-dustyRose font-medium mb-8 shadow-sm backdrop-blur-md">
             <span class="w-2 h-2 rounded-full bg-buttermilk animate-pulse"></span>
-            Featured Collaborator with <strong class="font-semibold">Bend App</strong> (10M+ Users)
+            As seen with <strong class="font-semibold">Bend App</strong> — AI Powered Mobility (10M+ Users)
         </div>
         
         <h1 class="font-serif text-5xl md:text-7xl text-dustyRose font-light leading-tight mb-6">
-            Where Ethereal Art Meets <br><span class="italic font-normal">High-Impact Movement</span>
+            Where Ethereal Art Meets <br><span class="italic font-normal text-periwinkle">High-Impact Movement</span>
         </h1>
         
-        <p class="text-base md:text-lg text-charcoal/80 max-w-2xl mx-auto mb-10 leading-relaxed font-light">
-            UGC Creator, Aerial Artist & Active Flexibility Specialist crafting story-driven, aesthetic content for female-focused wellness, movement, and beauty brands.
+        <p class="text-base md:text-lg text-charcoal/70 max-w-2xl mx-auto mb-10 leading-relaxed font-light italic">
+            UGC Creator, Aerial Artist & Active Flexibility Specialist crafting story-driven, dreamlike content for female-focused wellness, movement, and beauty brands.
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="#portfolio" class="bg-periwinkle hover:bg-dustyRose text-white px-8 py-3.5 rounded-full font-medium transition shadow-md">View UGC Portfolio</a>
-            <a href="#contact" class="border border-dustyRose/40 hover:border-dustyRose text-dustyRose px-8 py-3.5 rounded-full font-medium transition">Request Rate Card</a>
+            <a href="#portfolio" class="bg-periwinkle hover:bg-dustyRose text-white px-8 py-3.5 rounded-full font-light text-sm tracking-wider transition ethereal-glow">View UGC Portfolio</a>
+            <a href="#contact" class="bg-white/80 border border-dustyRose/30 hover:border-dustyRose text-dustyRose px-8 py-3.5 rounded-full font-light text-sm tracking-wider transition">Request Rate Card</a>
         </div>
     </section>
 
     <!-- FEATURED COLLAB / PROOF SECTION -->
-    <section id="collabs" class="py-12 bg-oat/40 border-y border-oat">
-        <div class="max-w-5xl mx-auto px-6 text-center">
-            <p class="text-xs uppercase tracking-widest text-dustyRose font-semibold mb-6">Spotlight Collaboration</p>
-            <div class="glass-card p-8 rounded-3xl max-w-3xl mx-auto text-left flex flex-col md:flex-row gap-8 items-center">
-                <div class="w-full md:w-1/2 aspect-vertical bg-charcoal/10 rounded-2xl flex items-center justify-center border border-periwinkle/20 relative overflow-hidden">
+    <section id="collabs" class="py-16 px-6">
+        <div class="max-w-5xl mx-auto text-center">
+            <p class="text-xs uppercase tracking-widest text-dustyRose/80 font-semibold mb-6">✨ Spotlight Collaboration ✨</p>
+            <div class="glass-card p-8 md:p-10 rounded-3xl max-w-3xl mx-auto text-left flex flex-col md:flex-row gap-8 items-center border border-white">
+                <div class="w-full md:w-1/2 aspect-vertical bg-mistLavender/60 rounded-2xl flex items-center justify-center border border-periwinkle/20 relative overflow-hidden group">
                     <span class="text-xs text-charcoal/50 text-center px-4">[ 9:16 Showcase Reel: Bend Mobility Routine ]</span>
                 </div>
                 <div class="w-full md:w-1/2 space-y-4">
-                    <span class="bg-buttermilk/60 text-charcoal text-xs font-semibold px-3 py-1 rounded-md">Mobility & Tech</span>
-                    <h3 class="font-serif text-3xl text-dustyRose">Bend Mobility App</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed">
+                    <span class="bg-buttermilk/50 text-charcoal text-xs font-light tracking-wider px-3 py-1 rounded-full border border-white">Mobility & Tech</span>
+                    <h3 class="font-serif text-3xl text-dustyRose italic">Bend Mobility App</h3>
+                    <p class="text-sm text-charcoal/80 leading-relaxed font-light">
                         Demonstrating safe flexibility training, core engagement, and functional movement through highly engaging, aesthetic UGC content.
                     </p>
-                    <ul class="text-xs space-y-2 text-charcoal/70 pt-2">
-                        <li>✨ <strong>Focus:</strong> Active Flexibility & Routine Integration</li>
-                        <li>✨ <strong>Vibe:</strong> Soft Athleticism & Accessible Guidance</li>
+                    <ul class="text-xs space-y-2 text-charcoal/70 pt-2 font-light">
+                        <li>🌸 <strong>Focus:</strong> Active Flexibility & Routine Integration</li>
+                        <li>🌸 <strong>Vibe:</strong> Soft Athleticism & Accessible Guidance</li>
                     </ul>
                 </div>
             </div>
@@ -104,76 +116,110 @@
     <!-- PORTFOLIO SECTION -->
     <section id="portfolio" class="py-20 px-6 max-w-6xl mx-auto">
         <div class="text-center mb-12">
-            <h2 class="font-serif text-4xl text-dustyRose mb-3">Content Portfolio</h2>
-            <p class="text-sm text-charcoal/70 max-w-md mx-auto">High-retention, scroll-stopping video content tailored for organic social and paid ads.</p>
+            <h2 class="font-serif text-4xl text-dustyRose mb-3 italic">Content Portfolio</h2>
+            <p class="text-xs tracking-widest uppercase text-charcoal/60 max-w-md mx-auto">Aesthetic, high-retention video content tailored for organic social & paid ads</p>
         </div>
 
         <!-- Video Grid -->
         <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <!-- Card 1 -->
-            <div class="glass-card p-4 rounded-2xl shadow-sm hover:shadow-md transition">
-                <div class="w-full aspect-vertical bg-oat rounded-xl mb-4 flex items-center justify-center relative overflow-hidden group">
-                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                        <span class="bg-white/80 text-dustyRose text-xs font-semibold px-4 py-2 rounded-full">Play Video</span>
+            <div class="glass-card p-4 rounded-3xl transition hover:-translate-y-1 duration-300">
+                <div class="w-full aspect-vertical bg-mistLavender/80 rounded-2xl mb-4 flex items-center justify-center relative overflow-hidden group border border-white">
+                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center backdrop-blur-sm">
+                        <span class="bg-white/90 text-dustyRose text-xs font-light tracking-wider px-5 py-2 rounded-full border border-periwinkle/30">Play Video</span>
                     </div>
                     <span class="text-xs text-charcoal/50 text-center px-4">[ Movement & Aerial Flow ]</span>
                 </div>
-                <h4 class="font-serif text-xl text-dustyRose mb-1">Aesthetic Low-Flow</h4>
-                <p class="text-xs text-charcoal/70">Hypnotic movement, line quality, and emotional storytelling.</p>
+                <h4 class="font-serif text-2xl text-dustyRose mb-1 italic">Aesthetic Low-Flow</h4>
+                <p class="text-xs text-charcoal/70 font-light">Hypnotic movement, line quality, and emotional storytelling.</p>
             </div>
 
             <!-- Card 2 -->
-            <div class="glass-card p-4 rounded-2xl shadow-sm hover:shadow-md transition">
-                <div class="w-full aspect-vertical bg-oat rounded-xl mb-4 flex items-center justify-center relative overflow-hidden group">
-                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                        <span class="bg-white/80 text-dustyRose text-xs font-semibold px-4 py-2 rounded-full">Play Video</span>
+            <div class="glass-card p-4 rounded-3xl transition hover:-translate-y-1 duration-300">
+                <div class="w-full aspect-vertical bg-mistLavender/80 rounded-2xl mb-4 flex items-center justify-center relative overflow-hidden group border border-white">
+                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center backdrop-blur-sm">
+                        <span class="bg-white/90 text-dustyRose text-xs font-light tracking-wider px-5 py-2 rounded-full border border-periwinkle/30">Play Video</span>
                     </div>
                     <span class="text-xs text-charcoal/50 text-center px-4">[ Active Flexibility Tutorial ]</span>
                 </div>
-                <h4 class="font-serif text-xl text-dustyRose mb-1">Safe Mobility & Drills</h4>
-                <p class="text-xs text-charcoal/70">Educational tips on strength-based range of motion.</p>
+                <h4 class="font-serif text-2xl text-dustyRose mb-1 italic">Safe Mobility & Drills</h4>
+                <p class="text-xs text-charcoal/70 font-light">Educational tips on strength-based range of motion.</p>
             </div>
 
             <!-- Card 3 -->
-            <div class="glass-card p-4 rounded-2xl shadow-sm hover:shadow-md transition">
-                <div class="w-full aspect-vertical bg-oat rounded-xl mb-4 flex items-center justify-center relative overflow-hidden group">
-                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center">
-                        <span class="bg-white/80 text-dustyRose text-xs font-semibold px-4 py-2 rounded-full">Play Video</span>
+            <div class="glass-card p-4 rounded-3xl transition hover:-translate-y-1 duration-300">
+                <div class="w-full aspect-vertical bg-mistLavender/80 rounded-2xl mb-4 flex items-center justify-center relative overflow-hidden group border border-white">
+                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center backdrop-blur-sm">
+                        <span class="bg-white/90 text-dustyRose text-xs font-light tracking-wider px-5 py-2 rounded-full border border-periwinkle/30">Play Video</span>
                     </div>
                     <span class="text-xs text-charcoal/50 text-center px-4">[ Whimsical Beauty & Lifestyle ]</span>
                 </div>
-                <h4 class="font-serif text-xl text-dustyRose mb-1">Ethereal Makeup & GRWM</h4>
-                <p class="text-xs text-charcoal/70">Soft, glowing aesthetic looks paired with lifestyle routines.</p>
+                <h4 class="font-serif text-2xl text-dustyRose mb-1 italic">Ethereal Beauty & GRWM</h4>
+                <p class="text-xs text-charcoal/70 font-light">Soft, glowing aesthetic looks paired with lifestyle routines.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION (NEW) -->
+    <section id="testimonials" class="py-20 px-6 max-w-5xl mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="font-serif text-4xl text-dustyRose mb-3 italic">Kind Words & Brand Love</h2>
+            <p class="text-xs tracking-widest uppercase text-charcoal/60">What partners say about working together</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Review 1 -->
+            <div class="glass-card p-8 rounded-3xl relative border border-white">
+                <p class="font-serif text-lg text-dustyRose italic mb-4">"PolerBear brings such a rare mix of hypnotic artistry and genuine educational value. Her mobility videos were seamless, aesthetic, and converted amazingly!"</p>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-periwinkle/30 flex items-center justify-center text-xs text-dustyRose font-serif font-bold">B</div>
+                    <div>
+                        <p class="text-xs font-medium text-charcoal">Marketing Team</p>
+                        <p class="text-[10px] text-charcoal/60 uppercase tracking-wider">Bend Mobility App</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Review 2 -->
+            <div class="glass-card p-8 rounded-3xl relative border border-white">
+                <p class="font-serif text-lg text-dustyRose italic mb-4">"Working with PolerBear was an absolute dream. Her vision, lighting, and soft whimsical aesthetic elevated our product content beyond what we imagined!"</p>
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 rounded-full bg-buttermilk/50 flex items-center justify-center text-xs text-dustyRose font-serif font-bold">A</div>
+                    <div>
+                        <p class="text-xs font-medium text-charcoal">Brand Coordinator</p>
+                        <p class="text-[10px] text-charcoal/60 uppercase tracking-wider">Activewear Partner</p>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- CONTACT / FOOTER -->
-    <section id="contact" class="py-20 px-6 bg-oat/50 border-t border-oat">
+    <section id="contact" class="py-20 px-6">
         <div class="max-w-3xl mx-auto text-center">
-            <h2 class="font-serif text-4xl text-dustyRose mb-4">Let’s Create Magic Together</h2>
-            <p class="text-sm text-charcoal/70 mb-8">Ready to showcase your brand through authentic, aesthetic movement content?</p>
+            <h2 class="font-serif text-4xl text-dustyRose mb-4 italic">Let’s Create Magic Together</h2>
+            <p class="text-xs tracking-widest uppercase text-charcoal/60 mb-8">Ready to showcase your brand through authentic, dreamlike movement?</p>
             
-            <form class="space-y-4 text-left max-w-xl mx-auto glass-card p-8 rounded-3xl">
+            <form class="space-y-4 text-left max-w-xl mx-auto glass-card p-8 md:p-10 rounded-3xl border border-white">
                 <div>
-                    <label class="block text-xs font-medium text-dustyRose mb-1">Your Name / Brand</label>
-                    <input type="text" placeholder="e.g. Lunalae Wear" class="w-full px-4 py-3 rounded-xl bg-white/80 border border-oat focus:outline-none focus:border-periwinkle text-sm">
+                    <label class="block text-xs font-light text-dustyRose mb-1 tracking-wider uppercase">Your Name / Brand</label>
+                    <input type="text" placeholder="e.g. Lunalae Wear" class="w-full px-4 py-3 rounded-xl bg-white/70 border border-periwinkle/20 focus:outline-none focus:border-periwinkle text-sm font-light">
                 </div>
                 <div>
-                    <label class="block text-xs font-medium text-dustyRose mb-1">Email Address</label>
-                    <input type="email" placeholder="hello@brand.com" class="w-full px-4 py-3 rounded-xl bg-white/80 border border-oat focus:outline-none focus:border-periwinkle text-sm">
+                    <label class="block text-xs font-light text-dustyRose mb-1 tracking-wider uppercase">Email Address</label>
+                    <input type="email" placeholder="hello@brand.com" class="w-full px-4 py-3 rounded-xl bg-white/70 border border-periwinkle/20 focus:outline-none focus:border-periwinkle text-sm font-light">
                 </div>
                 <div>
-                    <label class="block text-xs font-medium text-dustyRose mb-1">Project Details</label>
-                    <textarea rows="4" placeholder="Tell me about the content you need..." class="w-full px-4 py-3 rounded-xl bg-white/80 border border-oat focus:outline-none focus:border-periwinkle text-sm"></textarea>
+                    <label class="block text-xs font-light text-dustyRose mb-1 tracking-wider uppercase">Project Details</label>
+                    <textarea rows="4" placeholder="Tell me about the content you need..." class="w-full px-4 py-3 rounded-xl bg-white/70 border border-periwinkle/20 focus:outline-none focus:border-periwinkle text-sm font-light"></textarea>
                 </div>
-                <button type="button" class="w-full bg-dustyRose hover:bg-periwinkle text-white py-3.5 rounded-xl font-medium transition text-sm">Send Inquiry</button>
+                <button type="button" class="w-full bg-dustyRose hover:bg-periwinkle text-white py-3.5 rounded-xl font-light text-sm tracking-wider transition ethereal-glow">Send Inquiry</button>
             </form>
         </div>
     </section>
 
-    <footer class="py-6 text-center text-xs text-charcoal/50 border-t border-oat">
-        © 2026 PolarBear UGC. All rights reserved.
+    <footer class="py-6 text-center text-xs text-charcoal/40 font-light border-t border-periwinkle/10">
+        © 2026 PolerBear UGC. All rights reserved.
     </footer>
 
 </body>
