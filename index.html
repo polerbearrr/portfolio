@@ -1,284 +1,398 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PolerBear UGC | Ethereal Aerial & Movement Creator</title>
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500&display=swap" rel="stylesheet">
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        oat: '#E7D8C9',
-                        oatLight: '#FDFBF9',
-                        periwinkle: '#C18EB2',
-                        periwinkleSoft: '#AFC2CA',
-                        dustyRose: '#975563',
-                        buttermilk: '#E9C484',
-                        mistLavender: '#F4EFF6',
-                        charcoal: '#2D2329'
-                    },
-                    fontFamily: {
-                        serif: ['Cormorant Garamond', 'serif'],
-                        sans: ['Plus Jakarta Sans', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        .aspect-vertical { aspect-ratio: 9 / 16; }
-        .ethereal-bg {
-            background: radial-gradient(circle at 15% 15%, rgba(209, 172, 203, 0.28), transparent 45%),
-                        radial-gradient(circle at 85% 55%, rgba(233, 196, 132, 0.22), transparent 45%),
-                        radial-gradient(circle at 50% 85%, rgba(175, 194, 202, 0.25), transparent 50%),
-                        #FDFBF9;
-        }
-        .glass-card {
-            background: rgba(255, 255, 255, 0.6);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.85);
-            box-shadow: 0 8px 32px 0 rgba(151, 85, 99, 0.05);
-        }
-        .ethereal-glow {
-            box-shadow: 0 0 25px rgba(193, 142, 178, 0.3);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Leala Ko UGC portfolio</title>
+<meta name="claude:search" content="A UGC creator portfolio website for Leala Ko (PolerBear): lifestyle, beauty, wellness and tech user-generated content, with sample reels, TikToks and app videos. Brands watch sample vertical videos, read services, and reach out by email, Instagram or TikTok. Soft cream and candy-pink design with an elegant serif, like a creator media kit or rate-card landing page.">
+<meta name="description" content="Leala Ko (PolerBear) — lifestyle, beauty, wellness and tech UGC creator. Product analyst by day, pole dancer by night.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme]{color-scheme:light;--bg:#fbf5ef;--panel:#f6e4e6;--ink:#2d2329;--soft:#6e5a64;--rose:#a2566a;--candy:#f5b8cd;--line:#ead6cc}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}@media(max-width:900px){html{scroll-padding-top:116px}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.05;margin:0}
+a{color:inherit}img,video{max-width:100%;display:block}
+.band{padding-block:clamp(56px,7vw,104px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid var(--rose);cursor:pointer;font-family:inherit}
+.btn.fill{background:var(--rose);color:var(--bg)}.btn.line{background:transparent;color:var(--rose)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--candy);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
 </head>
-<body class="ethereal-bg text-charcoal font-sans antialiased selection:bg-periwinkle selection:text-white min-h-screen">
+<body>
 
-    <!-- NAVIGATION -->
-    <nav class="fixed top-0 left-0 w-full z-50 glass-card border-b border-white/60">
-        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="font-serif text-2xl font-semibold tracking-wider text-dustyRose italic">PolerBear UGC ✨</a>
-            <div class="hidden md:flex space-x-8 text-xs font-light tracking-widest uppercase text-charcoal/80">
-                <a href="#about" class="hover:text-periwinkle transition">About</a>
-                <a href="#portfolio" class="hover:text-periwinkle transition">Portfolio</a>
-                <a href="#collabs" class="hover:text-periwinkle transition">Featured Work</a>
-                <a href="#testimonials" class="hover:text-periwinkle transition">Reviews</a>
-            </div>
-            <a href="#contact" class="bg-dustyRose/90 hover:bg-periwinkle text-white text-xs font-light tracking-wider px-6 py-2.5 rounded-full transition shadow-sm border border-white/40">Work With Me</a>
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .bar{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px)}
+.brand{font-family:"Cormorant Garamond",serif;font-size:26px;font-weight:600;text-decoration:none;color:var(--rose);white-space:nowrap}
+.brand small{font-family:"Plus Jakarta Sans",sans-serif;font-size:13px;color:var(--soft);font-weight:500;margin-left:8px}
+nav .links{display:flex;gap:4px;margin:0 auto;overflow-x:auto;scrollbar-width:none}
+nav .links::-webkit-scrollbar{display:none}
+nav .links a{flex:none;text-decoration:none;font-size:14px;font-weight:500;color:var(--soft);padding:9px 14px;border-radius:999px;white-space:nowrap}
+nav .links a:hover{color:var(--rose)}
+nav .links a.on{background:var(--panel);color:var(--rose)}
+nav .btn{flex:none}
+@media(max-width:900px){nav .bar{flex-wrap:wrap;row-gap:6px}nav .links{order:3;width:100%;margin:0}nav .btn{margin-left:auto;min-height:40px;padding:0 16px;font-size:14px}}
+</style>
+<nav>
+  <div class="bar">
+    <a class="brand" href="#top">Leala Ko<small>PolerBear</small></a>
+    <div class="links" id="navlinks">
+      <a href="#top">Home</a>
+      <a href="#active">Active &amp; dance</a>
+      <a href="#beauty">Beauty &amp; lifestyle</a>
+      <a href="#bend">Bend app</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+    </div>
+    <a class="btn fill" href="#contact">Work with me</a>
+  </div>
+</nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(40px,5.6vw,68px);color:var(--ink)}
+.hero h1 em{color:var(--rose)}
+.hero .lede{font-size:clamp(17px,1.6vw,20px);color:var(--soft);max-width:34em;margin:22px 0 28px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px}
+.phone{justify-self:center;width:min(100%,330px);aspect-ratio:9/16;border-radius:34px;overflow:hidden;background:#1a1216;border:8px solid #2d2329;box-shadow:0 30px 60px -20px rgba(151,85,99,.45)}
+.phone video{width:100%;height:100%;object-fit:cover}
+.pillrow{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.pill{font-size:14px;padding:6px 14px;border-radius:999px;background:var(--panel);color:var(--ink)}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.phone{width:min(78vw,300px)}}
+</style>
+<header class="band" id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Product analyst by day, <em>pole dancer</em> by night, and content creator all day.</h1>
+      <p class="lede">I make lifestyle, beauty, wellness and tech UGC for brands that speak to women. Real routines, clear product stories, and the kind of movement that stops the scroll.</p>
+      <div class="cta"><a class="btn fill" href="#work">See my work</a><a class="btn line" href="#contact">Email me</a></div>
+      <div class="pillrow"><span class="pill">Lifestyle</span><span class="pill">Beauty &amp; GRWM</span><span class="pill">Wellness &amp; fitness</span><span class="pill">Apps &amp; tech</span></div>
+    </div>
+    <div class="phone"><video src="videos/fairy-spin.mp4" poster="videos/fairy-spin.jpg" autoplay muted loop playsinline aria-label="Pole spin video sample"></video></div>
+  </div>
+</header>
+
+
+
+<style>
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin-bottom:26px}
+.head h2{font-size:clamp(34px,4.4vw,52px)}
+.head p{color:var(--soft);margin:0;max-width:30em}
+.workhead{text-align:center;background:linear-gradient(to bottom,var(--bg) 0,var(--panel) 110px,var(--panel) calc(100% - 110px),var(--bg) 100%)}
+.workhead h2{font-size:clamp(40px,5.4vw,66px);color:var(--rose)}
+.workhead p{color:var(--soft);font-size:17px;margin:10px 0 20px}
+.jump{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.jump a{background:var(--bg);min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:999px;border:1.5px solid var(--rose);color:var(--rose);text-decoration:none;font-weight:500;font-size:15px}
+.jump a:hover{background:var(--rose);color:#fff}
+.activeband{background:linear-gradient(to bottom,var(--bg) 0,#fffdfb 110px,#fffdfb calc(100% - 110px),var(--bg) 100%)}
+.activeband .wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,2.1fr);gap:clamp(22px,3.5vw,48px);align-items:start}
+.activeband .tag,.beautyband .tag{display:block;font-size:13px;font-weight:600;color:var(--rose)}
+.activeband .big-t{font-size:clamp(32px,3.8vw,48px);margin:8px 0 0}
+.activeband .rail{grid-auto-columns:minmax(0,1fr);grid-auto-flow:column}
+@media(max-width:900px){.activeband .wrap{grid-template-columns:minmax(0,1fr)}.activeband .rail{grid-auto-columns:min(70vw,260px)}}
+.sub h3{font-size:clamp(28px,3.4vw,40px)}
+.why-brand{margin:10px 0 14px;font-size:17px;color:var(--soft)}
+.chips{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
+.chips li{padding:6px 14px;border-radius:999px;background:var(--panel);font-size:14px;color:var(--ink)}
+.beautyband .chips{margin-bottom:20px}.beautyband .chips li{background:var(--bg)}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:min(72vw,270px);gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.rail .card{scroll-snap-align:start}
+.beautyband{background:linear-gradient(to bottom,var(--bg) 0,var(--panel) 110px,var(--panel) calc(100% - 110px),var(--bg) 100%)}
+.beautyband .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.beautyband h3.big-t{font-size:clamp(34px,4.2vw,54px)}
+.beautyband .intro p{color:var(--soft);font-size:17px}
+.stamp-label{font-size:14px!important;font-weight:600;color:var(--rose)!important;margin:4px 0 8px}
+.stamp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:22px}
+.stamp div{background:var(--bg);border-radius:14px;padding:10px 12px}
+.stamp b{display:block;font-family:"Cormorant Garamond",serif;font-size:26px;line-height:1;color:var(--rose)}
+.stamp span{font-size:13px;color:var(--soft)}
+@media(max-width:420px){.stamp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.beautyband .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.beautyband .intro{grid-column:1/-1}}
+@media(max-width:520px){.beautyband .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.card video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#1a1216}
+.card h3{font-size:25px;margin:6px 0 4px}
+.card .tag{display:block;margin-top:12px;font-size:13px;font-weight:600;color:var(--rose)}
+.card p{margin:6px 0 0;color:var(--soft);font-size:15px}
+.card .nums{font-size:14px}.card .nums b{font-family:"Cormorant Garamond",serif;font-size:24px;color:var(--rose)}
+.card.star video{box-shadow:0 0 0 3px var(--candy)}
+.collab{background:#3b2430;color:#fbf0f3;border-radius:30px;max-width:1180px;margin-inline:auto;padding:clamp(22px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.collab .kicker{font-size:14px;font-weight:600;color:var(--candy)}
+.collab h3{font-size:clamp(44px,6vw,76px);margin:8px 0 10px;color:#fff}
+.collab p{color:#e7d3db;font-size:17px;margin:0 0 22px;max-width:30em}
+.collab .claim{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(22px,2.4vw,28px);line-height:1.2;color:#fff;margin:0 0 16px}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 24px}
+.big div{border-top:1.5px solid rgba(245,184,205,.45);padding-top:10px}
+.big b{display:block;font-family:"Cormorant Garamond",serif;font-size:clamp(30px,3.4vw,44px);line-height:1;color:var(--candy)}
+.big span{font-size:13px;color:#d9c2cc}
+.made{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px;font-size:15px;color:#f0dfe6}
+.made li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--candy);margin-right:10px;vertical-align:middle}
+.collab .btn{border-color:var(--candy);color:var(--candy)}
+.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.phones figure{margin:0}
+.phones .chip{display:inline-block;margin-bottom:10px;padding:5px 12px;border-radius:999px;background:var(--candy);color:#3b2430;font-size:13px;font-weight:600}
+.phones video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;border:6px solid #1c1116;background:#1c1116;box-shadow:0 24px 50px -18px rgba(0,0,0,.6)}
+.phones figcaption{margin-top:10px;font-size:14px;color:#d9c2cc}
+.phones figure:nth-child(2){margin-top:44px}
+@media(max-width:860px){.collab{grid-template-columns:minmax(0,1fr)}.phones figure:nth-child(2){margin-top:0}}
+</style>
+<section class="band workhead" id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <p>Three kinds of content I make for brands. Tap any video to play with sound.</p>
+    <div class="jump"><a href="#active">Active &amp; dance lifestyle</a><a href="#beauty">Beauty &amp; lifestyle</a><a href="#bend">Bend app</a></div>
+  </div>
+</section>
+
+<section class="band activeband" id="active">
+  <div class="wrap">
+    <div class="intro">
+      <span class="tag">Active &amp; dance lifestyle</span>
+      <h3 class="big-t">Strength, movement and real routines.</h3>
+      <p class="why-brand">Movement connects and makes a product feel lived-in. My content celebrates strength, femininity and confidence, so activewear, skincare, recovery and wellness brands fit right in, from getting ready for class to winding down after training.</p>
+      <ul class="chips"><li>Feminine &amp; confident</li><li>Strength &amp; recovery</li><li>Real training routines</li></ul>
+    </div>
+    <div class="rail" id="r-active">
+
+      <article class="card">
+        <video src="videos/pole-gear-worth-your-money.mp4" poster="videos/pole-gear-worth-your-money.jpg" controls playsinline preload="none"></video>
+        <span class="tag">Product roundup · voiceover</span>
+        <h3>Worth your money</h3>
+        <p>A talking-head list of gear I actually use, with product shots and on-screen text.</p>
+      </article>
+      <article class="card">
+        <video src="videos/not-graceful.mp4" poster="videos/not-graceful.jpg" controls playsinline preload="none"></video>
+        <span class="tag">Relatable humor · beginner</span>
+        <h3>"I'm not graceful"</h3>
+        <p>A trend-style hook that talks straight to women who are scared to start.</p>
+      </article>
+      <article class="card">
+        <video src="videos/holiday-heels.mp4" poster="videos/holiday-heels.jpg" controls playsinline preload="none"></video>
+        <span class="tag">Dance · seasonal</span>
+        <h3>Holiday heels</h3>
+        <p>A cinematic performance piece with a playful text hook, timed for the holidays.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band beautyband" id="beauty">
+  <div class="wrap">
+    <div class="intro">
+      <span class="tag" style="font-size:13px;font-weight:600;color:var(--rose)">Beauty &amp; lifestyle</span>
+      <h3 class="big-t">Try-ons, first impressions, real wear tests.</h3>
+      <p>Filmed in my own space, the way your customers actually use your product.</p>
+      <p class="why-brand">Beauty shoppers trust real faces and honest first impressions more than polished ads. I show texture, wear and how a product fits into a busy day, so viewers can picture it on themselves.</p>
+      <ul class="chips"><li>Honest first impressions</li><li>Real skin, real lighting</li><li>Everyday wear tests</li></ul>
+      <p class="stamp-label">The compliment necklace, on TikTok</p>
+      <div class="stamp">
+        <div><b>586.6K</b><span>views</span></div>
+        <div><b>24.5K</b><span>likes</span></div>
+        <div><b>2,584</b><span>saves</span></div>
+        <div><b>458</b><span>shares</span></div>
+      </div>
+      <a class="btn line" href="https://www.tiktok.com/@lealako" target="_blank" rel="noopener">See my TikTok</a>
+    </div>
+    <article class="card star">
+      <video src="videos/necklace.mp4" poster="videos/necklace.jpg" controls playsinline preload="none"></video>
+      <span class="tag">Accessories try-on · TikTok</span>
+      <h3>The compliment necklace</h3>
+      <p>A quick try-on of a piece I wear almost every day, and why people keep asking about it.</p>
+    </article>
+    <article class="card">
+        <video src="videos/popique-review.mp4" poster="videos/popique-review.jpg" controls playsinline preload="none"></video>
+        <span class="tag">Beauty review · TikTok</span>
+        <h3>Popique setting spray</h3>
+        <p>Application, first impressions and a transfer test, all in one honest review.</p>
+      </article>
+  </div>
+</section>
+
+<section class="band bendband" id="bend">
+  <div class="collab">
+      <div>
+        <span class="kicker">Featured app collab</span>
+        <h3>Bend</h3>
+        <p class="claim">The #1 app for daily stretching, with over 10 million users.</p>
+        <p>I run @bend_with_leala, a creator account for Bend. I turn the app's stretches into short routines people actually try, then drive them to the app with my referral code.</p>
+        <div class="big">
+          <div><b>77.7K</b><span>views on my top two reels</span></div>
+          <div><b>2,309</b><span>likes</span></div>
+          <div><b>1,371</b><span>shares</span></div>
         </div>
-    </nav>
+        <ul class="made">
+          <li>Side-by-side comparisons that explain a concept fast</li>
+          <li>In-app screen moments next to real practice</li>
+          <li>Referral code calls to action in every post</li>
+        </ul>
+        <a class="btn line" href="https://www.instagram.com/bend_with_leala/" target="_blank" rel="noopener">See @bend_with_leala</a>
+      </div>
+      <div class="phones">
+        <figure><span class="chip">49.5K views</span><video src="videos/bend-mobility-vs-flexibility.mp4" poster="videos/bend-mobility-vs-flexibility.jpg" controls playsinline preload="none"></video>
+          <figcaption>Mobility vs flexibility · 1,622 likes · 847 shares</figcaption></figure>
+        <figure><span class="chip">28.2K views</span><video src="videos/bend-warm-up.mp4" poster="videos/bend-warm-up.jpg" controls playsinline preload="none"></video>
+          <figcaption>With vs without a warm-up · 687 likes · 524 shares</figcaption></figure>
+      </div>
+    
+  </div>
+</section>
 
-    <!-- HERO SECTION -->
-    <section class="pt-36 pb-20 px-6 max-w-5xl mx-auto text-center relative">
-        <!-- Trust Badge -->
-        <div class="inline-flex items-center gap-2 bg-white/80 border border-periwinkle/30 px-5 py-2 rounded-full text-xs text-dustyRose font-medium mb-8 shadow-sm backdrop-blur-md">
-            <span class="w-2 h-2 rounded-full bg-buttermilk animate-pulse"></span>
-            As seen with <strong class="font-semibold">Bend App</strong> — AI Powered Mobility (10M+ Users)
-        </div>
-        
-        <h1 class="font-serif text-5xl md:text-7xl text-dustyRose font-light leading-tight mb-6">
-            Where Ethereal Art Meets <br><span class="italic font-normal text-periwinkle">High-Impact Movement</span>
-        </h1>
-        
-        <p class="text-base md:text-lg text-charcoal/70 max-w-2xl mx-auto mb-10 leading-relaxed font-light italic">
-            UGC Creator, Aerial Artist & Active Flexibility Specialist crafting story-driven, dreamlike content for female-focused wellness, movement, and beauty brands.
-        </p>
+<style>
+.about{background:linear-gradient(to bottom,var(--bg) 0,var(--panel) 110px,var(--panel) calc(100% - 110px),var(--bg) 100%)}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px)}
+.about h2{font-size:clamp(34px,4.4vw,52px)}
+.about p{margin:0 0 16px;font-size:17px}
+.why{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.why li{padding:18px 20px;border-radius:18px;background:var(--bg)}
+.why b{display:block;font-family:"Cormorant Garamond",serif;font-size:23px;color:var(--rose);margin-bottom:2px}
+.why span{color:var(--soft);font-size:15px}
+@media(max-width:760px){.about .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>Hi, I'm Leala.</h2>
+      <p style="margin-top:20px">By day I'm a product analyst at a B2B software company, so I know how to explain what a product does and why it matters, without sounding like an ad.</p>
+      <p>By night I'm a pole dancer. My content is about health, wellness and feeling feminine in your own body, and about showing girls they don't have to be graceful to start.</p>
+      <p>Most creators have one of those sides. I bring both to every brief.</p>
+    </div>
+    <ul class="why">
+      <li><b>Clear product stories</b><span>I write hooks and scripts that show what a product does in the first seconds.</span></li>
+      <li><b>Real routines</b><span>Products appear in my actual day: work, training, getting ready.</span></li>
+      <li><b>Strong visuals</b><span>Movement, styling and lighting that look good with the sound off.</span></li>
+    </ul>
+  </div>
+</section>
 
-        <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="#portfolio" class="bg-periwinkle hover:bg-dustyRose text-white px-8 py-3.5 rounded-full font-light text-sm tracking-wider transition ethereal-glow">View UGC Portfolio</a>
-            <a href="#contact" class="bg-white/80 border border-dustyRose/30 hover:border-dustyRose text-dustyRose px-8 py-3.5 rounded-full font-light text-sm tracking-wider transition">Request Rate Card</a>
-        </div>
-    </section>
+<style>
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.svc div{padding:24px;border-radius:20px;border:1.5px solid var(--line)}
+.svc h3{font-size:25px;margin-bottom:6px}
+.svc p{margin:0;color:var(--soft);font-size:15px}
+.note{margin-top:22px;color:var(--soft);font-size:15px}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="services">
+  <div class="wrap">
+    <div class="head"><h2>What I make</h2><p>Edited videos ready to post, or raw footage for your team to cut.</p></div>
+    <div class="svc">
+      <div><h3>UGC videos</h3><p>Hook, voiceover and lifestyle B-roll, edited for Reels, TikTok and ads.</p></div>
+      <div><h3>App walkthroughs</h3><p>Screen-and-face demos that explain features simply. My day job, on camera.</p></div>
+      <div><h3>Beauty &amp; GRWM</h3><p>Get-ready-with-me and routine videos built around your product.</p></div>
+      <div><h3>Wellness &amp; fitness</h3><p>Training, recovery and post-workout routines with a real athlete.</p></div>
+      <div><h3>Product photos</h3><p>Styled stills and in-use shots to go with your videos.</p></div>
+      <div><h3>Ad usage</h3><p>Rights to run my content as paid ads, priced by length of use.</p></div>
+    </div>
+    <p class="note">Rates and turnaround are on my rate card. Email me and I'll send it the same week.</p>
+  </div>
+</section>
 
-    <!-- ABOUT ME SECTION (NEW) -->
-    <section id="about" class="py-20 px-6 max-w-6xl mx-auto">
-        <div class="glass-card p-8 md:p-14 rounded-[2.5rem] border border-white relative overflow-hidden">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                <!-- Photo Collage Frame (Left) -->
-                <div class="lg:col-span-5 relative flex justify-center">
-                    <div class="relative w-64 md:w-72 aspect-[3/4] rounded-3xl bg-mistLavender border-2 border-white shadow-lg overflow-hidden transform -rotate-2">
-                        <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center text-charcoal/50">
-                            <span class="text-3xl mb-2">🌸</span>
-                            <span class="text-xs font-serif italic">[ Portrait: Aerial / Studio Photo ]</span>
-                        </div>
-                    </div>
-                    <!-- Secondary Accent Photo Frame -->
-                    <div class="absolute -bottom-6 -right-2 w-44 aspect-square rounded-2xl bg-oat border-2 border-white shadow-md overflow-hidden transform rotate-6 hidden sm:flex items-center justify-center text-center p-4">
-                        <span class="text-[10px] font-serif text-dustyRose italic">[ Action Shot: Active Flex / Flow ]</span>
-                    </div>
-                </div>
+<style>
+.proof{background:linear-gradient(to bottom,var(--bg) 0,var(--panel) 110px,var(--panel) 52%,#d9a7b5 80%,var(--rose) 100%);padding-bottom:clamp(110px,12vw,170px)}
+.proof .wrap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;align-items:start}
+.stat b{display:block;font-variant-numeric:lining-nums;margin-bottom:6px;font-family:"Cormorant Garamond",serif;font-size:clamp(34px,4vw,48px);line-height:1;color:var(--rose)}
+.stat span{font-size:14px;color:var(--soft)}
+@media(max-width:760px){.proof .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band proof" aria-label="Highlights">
+  <div class="wrap">
+    <div class="stat"><b data-n="586.6" data-u="K" data-d="1">586.6K</b><span>Views on my top TikTok, a jewelry video</span></div>
+    <div class="stat"><b data-n="1.1" data-u="M" data-d="1">1.1M</b><span>Views on my most-viewed Instagram reel</span></div>
+    <div class="stat"><b data-n="49.5" data-u="K" data-d="1">49.5K</b><span>Views on my top Bend app reel</span></div>
+    <div class="stat"><b data-n="2584" data-u="" data-d="0">2,584</b><span>Saves on that one TikTok</span></div>
+  </div>
+</section>
 
-                <!-- Text Content (Right) -->
-                <div class="lg:col-span-7 space-y-6">
-                    <div class="inline-block bg-periwinkle/15 text-dustyRose text-xs tracking-widest uppercase px-4 py-1.5 rounded-full font-semibold">
-                        The Artist Behind The Lens
-                    </div>
-                    
-                    <h2 class="font-serif text-4xl md:text-5xl text-dustyRose italic leading-tight">
-                        Hi, I’m PolerBear. <br><span class="not-italic text-charcoal text-3xl font-light">Combining strength, grace, and authentic storytelling.</span>
-                    </h2>
+<style>
+.contact{background:var(--rose);color:#fff;text-align:center;padding-top:clamp(20px,3vw,40px)}
+.contact h2{font-size:clamp(38px,5vw,64px);color:#fff}
+.contact p{font-size:17px;opacity:.92;margin:14px auto 30px;max-width:32em}
+.socials{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.soc{display:flex;flex-direction:column;align-items:center;gap:10px;min-width:150px;padding:22px 18px;border-radius:22px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;transition:transform .2s,background .2s}
+.soc:hover{transform:translateY(-3px);background:rgba(255,255,255,.2)}
+.soc svg{width:34px;height:34px}
+.soc b{font-size:16px}.soc span{font-size:14px;opacity:.85;overflow-wrap:anywhere}
+.copy{margin-top:22px;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #fff;background:transparent;color:#fff;font:600 14px "Plus Jakarta Sans",sans-serif;cursor:pointer}
+</style>
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <h2>Let's make something together.</h2>
+    <p>Tell me about your brand and what you need. Email is fastest for briefs and rate cards, or say hi on Instagram or TikTok.</p>
+    <div class="socials">
+      <a class="soc" href="mailto:leala.u.ko@gmail.com?subject=UGC%20inquiry" aria-label="Email leala.u.ko@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg>
+        <b>Email</b><span>leala.u.ko@gmail.com</span></a>
+      <a class="soc" href="https://www.instagram.com/poler.bearr/" target="_blank" rel="noopener" aria-label="Instagram @poler.bearr">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg>
+        <b>Instagram</b><span>@poler.bearr</span></a>
+      <a class="soc" href="https://www.tiktok.com/@lealako" target="_blank" rel="noopener" aria-label="TikTok @lealako">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1.1v6.2c0 3.6-2.6 5.9-5.7 5.9A5.6 5.6 0 0 1 5.3 15c0-3.4 2.9-6 6.6-5.5v3.2c-1.6-.4-3.3.6-3.3 2.3 0 1.3 1 2.4 2.4 2.4 1.5 0 2.5-1 2.5-2.9V3h3.1z"/></svg>
+        <b>TikTok</b><span>@lealako</span></a>
+    </div>
+    <button class="copy" id="copy" type="button">Copy email address</button>
+  </div>
+</section>
 
-                    <p class="text-sm md:text-base text-charcoal/80 font-light leading-relaxed">
-                        As an aerial artist and pole dancer with a deep focus on active flexibility and safe mobility, I blend athletic discipline with soft, whimsical aesthetics. My content isn’t just visually captivating—it educates, inspires confidence, and creates genuine connection.
-                    </p>
+<style>
+footer{padding:22px max(5vw,16px);font-size:14px;color:#f6dfe6;background:var(--rose);text-align:center}
+</style>
+<footer>© 2026 Leala Ko · PolerBear</footer>
 
-                    <!-- Core Pillars Grid -->
-                    <div class="grid grid-cols-2 gap-4 pt-2">
-                        <div class="p-4 rounded-2xl bg-white/50 border border-periwinkle/15">
-                            <span class="text-base">✨</span>
-                            <h4 class="font-serif text-lg text-dustyRose italic font-semibold">Active Flexibility</h4>
-                            <p class="text-xs text-charcoal/70 font-light">Promoting strength-based mobility and safe movement culture.</p>
-                        </div>
-                        <div class="p-4 rounded-2xl bg-white/50 border border-periwinkle/15">
-                            <span class="text-base">💄</span>
-                            <h4 class="font-serif text-lg text-dustyRose italic font-semibold">Whimsical Aesthetics</h4>
-                            <p class="text-xs text-charcoal/70 font-light">Dreamy makeup, luminous lighting, and soft lifestyle storytelling.</p>
-                        </div>
-                    </div>
-
-                    <div class="pt-2">
-                        <a href="#contact" class="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-dustyRose font-medium hover:text-periwinkle transition">
-                            Let's Build A Campaign Together ➔
-                        </a>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FEATURED COLLAB / PROOF SECTION -->
-    <section id="collabs" class="py-12 px-6">
-        <div class="max-w-5xl mx-auto text-center">
-            <p class="text-xs uppercase tracking-widest text-dustyRose/80 font-semibold mb-6">✨ Spotlight Collaboration ✨</p>
-            <div class="glass-card p-8 md:p-10 rounded-3xl max-w-3xl mx-auto text-left flex flex-col md:flex-row gap-8 items-center border border-white">
-                <div class="w-full md:w-1/2 aspect-vertical bg-mistLavender/60 rounded-2xl flex items-center justify-center border border-periwinkle/20 relative overflow-hidden group">
-                    <span class="text-xs text-charcoal/50 text-center px-4">[ 9:16 Showcase Reel: Bend Mobility Routine ]</span>
-                </div>
-                <div class="w-full md:w-1/2 space-y-4">
-                    <span class="bg-buttermilk/50 text-charcoal text-xs font-light tracking-wider px-3 py-1 rounded-full border border-white">Mobility & Tech</span>
-                    <h3 class="font-serif text-3xl text-dustyRose italic">Bend Mobility App</h3>
-                    <p class="text-sm text-charcoal/80 leading-relaxed font-light">
-                        Demonstrating safe flexibility training, core engagement, and functional movement through highly engaging, aesthetic UGC content.
-                    </p>
-                    <ul class="text-xs space-y-2 text-charcoal/70 pt-2 font-light">
-                        <li>🌸 <strong>Focus:</strong> Active Flexibility & Routine Integration</li>
-                        <li>🌸 <strong>Vibe:</strong> Soft Athleticism & Accessible Guidance</li>
-                    </ul>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- PORTFOLIO SECTION -->
-    <section id="portfolio" class="py-20 px-6 max-w-6xl mx-auto">
-        <div class="text-center mb-12">
-            <h2 class="font-serif text-4xl text-dustyRose mb-3 italic">Content Portfolio</h2>
-            <p class="text-xs tracking-widest uppercase text-charcoal/60 max-w-md mx-auto">Aesthetic, high-retention video content tailored for organic social & paid ads</p>
-        </div>
-
-        <!-- Video Grid -->
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Card 1 -->
-            <div class="glass-card p-4 rounded-3xl transition hover:-translate-y-1 duration-300">
-                <div class="w-full aspect-vertical bg-mistLavender/80 rounded-2xl mb-4 flex items-center justify-center relative overflow-hidden group border border-white">
-                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center backdrop-blur-sm">
-                        <span class="bg-white/90 text-dustyRose text-xs font-light tracking-wider px-5 py-2 rounded-full border border-periwinkle/30">Play Video</span>
-                    </div>
-                    <span class="text-xs text-charcoal/50 text-center px-4">[ Movement & Aerial Flow ]</span>
-                </div>
-                <h4 class="font-serif text-2xl text-dustyRose mb-1 italic">Aesthetic Low-Flow</h4>
-                <p class="text-xs text-charcoal/70 font-light">Hypnotic movement, line quality, and emotional storytelling.</p>
-            </div>
-
-            <!-- Card 2 -->
-            <div class="glass-card p-4 rounded-3xl transition hover:-translate-y-1 duration-300">
-                <div class="w-full aspect-vertical bg-mistLavender/80 rounded-2xl mb-4 flex items-center justify-center relative overflow-hidden group border border-white">
-                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center backdrop-blur-sm">
-                        <span class="bg-white/90 text-dustyRose text-xs font-light tracking-wider px-5 py-2 rounded-full border border-periwinkle/30">Play Video</span>
-                    </div>
-                    <span class="text-xs text-charcoal/50 text-center px-4">[ Active Flexibility Tutorial ]</span>
-                </div>
-                <h4 class="font-serif text-2xl text-dustyRose mb-1 italic">Safe Mobility & Drills</h4>
-                <p class="text-xs text-charcoal/70 font-light">Educational tips on strength-based range of motion.</p>
-            </div>
-
-            <!-- Card 3 -->
-            <div class="glass-card p-4 rounded-3xl transition hover:-translate-y-1 duration-300">
-                <div class="w-full aspect-vertical bg-mistLavender/80 rounded-2xl mb-4 flex items-center justify-center relative overflow-hidden group border border-white">
-                    <div class="absolute inset-0 bg-dustyRose/10 opacity-0 group-hover:opacity-100 transition flex items-center justify-center backdrop-blur-sm">
-                        <span class="bg-white/90 text-dustyRose text-xs font-light tracking-wider px-5 py-2 rounded-full border border-periwinkle/30">Play Video</span>
-                    </div>
-                    <span class="text-xs text-charcoal/50 text-center px-4">[ Whimsical Beauty & Lifestyle ]</span>
-                </div>
-                <h4 class="font-serif text-2xl text-dustyRose mb-1 italic">Ethereal Beauty & GRWM</h4>
-                <p class="text-xs text-charcoal/70 font-light">Soft, glowing aesthetic looks paired with lifestyle routines.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- TESTIMONIALS SECTION -->
-    <section id="testimonials" class="py-20 px-6 max-w-5xl mx-auto">
-        <div class="text-center mb-12">
-            <h2 class="font-serif text-4xl text-dustyRose mb-3 italic">Kind Words & Brand Love</h2>
-            <p class="text-xs tracking-widest uppercase text-charcoal/60">What partners say about working together</p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <!-- Review 1 -->
-            <div class="glass-card p-8 rounded-3xl relative border border-white">
-                <p class="font-serif text-lg text-dustyRose italic mb-4">"PolerBear brings such a rare mix of hypnotic artistry and genuine educational value. Her mobility videos were seamless, aesthetic, and converted amazingly!"</p>
-                <div class="flex items-center gap-3">
-                    <div class="w-8 h-8 rounded-full bg-periwinkle/30 flex items-center justify-center text-xs text-dustyRose font-serif font-bold">B</div>
-                    <div>
-                        <p class="text-xs font-medium text-charcoal">Marketing Team</p>
-                        <p class="text-[10px] text-charcoal/60 uppercase tracking-wider">Bend Mobility App</p>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Review 2 -->
-            <div class="glass-card p-8 rounded-3xl relative border border-white">
-                <p class="font-serif text-lg text-dustyRose italic mb-4">"Working with PolerBear was an absolute dream. Her vision, lighting, and soft whimsical aesthetic elevated our product content beyond what we imagined!"</p>
-                <div class="flex items-center gap-3">
-                    <div class="w-8 h-8 rounded-full bg-buttermilk/50 flex items-center justify-center text-xs text-dustyRose font-serif font-bold">A</div>
-                    <div>
-                        <p class="text-xs font-medium text-charcoal">Brand Coordinator</p>
-                        <p class="text-[10px] text-charcoal/60 uppercase tracking-wider">Activewear Partner</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- CONTACT / FOOTER -->
-    <section id="contact" class="py-20 px-6">
-        <div class="max-w-3xl mx-auto text-center">
-            <h2 class="font-serif text-4xl text-dustyRose mb-4 italic">Let’s Create Magic Together</h2>
-            <p class="text-xs tracking-widest uppercase text-charcoal/60 mb-8">Ready to showcase your brand through authentic, dreamlike movement?</p>
-            
-            <form class="space-y-4 text-left max-w-xl mx-auto glass-card p-8 md:p-10 rounded-3xl border border-white">
-                <div>
-                    <label class="block text-xs font-light text-dustyRose mb-1 tracking-wider uppercase">Your Name / Brand</label>
-                    <input type="text" placeholder="e.g. Lunalae Wear" class="w-full px-4 py-3 rounded-xl bg-white/70 border border-periwinkle/20 focus:outline-none focus:border-periwinkle text-sm font-light">
-                </div>
-                <div>
-                    <label class="block text-xs font-light text-dustyRose mb-1 tracking-wider uppercase">Email Address</label>
-                    <input type="email" placeholder="hello@brand.com" class="w-full px-4 py-3 rounded-xl bg-white/70 border border-periwinkle/20 focus:outline-none focus:border-periwinkle text-sm font-light">
-                </div>
-                <div>
-                    <label class="block text-xs font-light text-dustyRose mb-1 tracking-wider uppercase">Project Details</label>
-                    <textarea rows="4" placeholder="Tell me about the content you need..." class="w-full px-4 py-3 rounded-xl bg-white/70 border border-periwinkle/20 focus:outline-none focus:border-periwinkle text-sm font-light"></textarea>
-                </div>
-                <button type="button" class="w-full bg-dustyRose hover:bg-periwinkle text-white py-3.5 rounded-xl font-light text-sm tracking-wider transition ethereal-glow">Send Inquiry</button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="py-6 text-center text-xs text-charcoal/40 font-light border-t border-periwinkle/10">
-        © 2026 PolerBear UGC. All rights reserved.
-    </footer>
-
+<script>
+{
+  const counts = [...document.querySelectorAll(".stat b[data-n]")];
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const fmt = (b, v) => {
+    const d = Number(b.dataset.d);
+    return (d ? v.toFixed(d) : Math.round(v).toLocaleString("en-US")) + b.dataset.u;
+  };
+  const run = (b) => {
+    const end = Number(b.dataset.n), t0 = performance.now(), dur = 1400;
+    const tick = (t) => {
+      const k = Math.min(1, (t - t0) / dur), e = 1 - (1 - k) ** 3;
+      b.textContent = fmt(b, end * e);
+      if (k < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  };
+  if (!calm && "IntersectionObserver" in window) {
+    const counter = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { run(e.target); counter.unobserve(e.target); }
+    }), { threshold: 0.6 });
+    counts.forEach(b => counter.observe(b));
+  }
+  const links = [...document.querySelectorAll("#navlinks a")];
+  const secs = links.map(l => document.querySelector(l.getAttribute("href"))).filter(Boolean);
+  const spy = new IntersectionObserver(es => {
+    es.forEach(e => {
+      if (e.isIntersecting) {
+        links.forEach(l => {
+          const on = l.getAttribute("href") === "#" + e.target.id;
+          l.classList.toggle("on", on);
+          if (on) {
+            const box = l.parentElement;
+            if (box.scrollWidth > box.clientWidth) box.scrollLeft = l.offsetLeft - box.clientWidth / 2 + l.offsetWidth / 2;
+          }
+        });
+      }
+    });
+  }, { rootMargin: "-45% 0px -50% 0px" });
+  secs.forEach(x => spy.observe(x));
+  const TO = "leala.u.ko@gmail.com";
+  const btn = document.getElementById("copy");
+  btn.addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(TO); btn.textContent = "Copied!"; }
+    catch { btn.textContent = TO; }
+    setTimeout(() => { btn.textContent = "Copy email address"; }, 2500);
+  });
+}
+</script>
 </body>
 </html>
