@@ -134,13 +134,15 @@ nav .btn{flex:none}
 .made{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:8px;font-size:15px;color:#f0dfe6}
 .made li::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--candy);margin-right:10px;vertical-align:middle}
 .collab .btn{border-color:var(--candy);color:var(--candy)}
-.phones{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
 .phones figure{margin:0}
 .phones .chip{display:inline-block;margin-bottom:10px;padding:5px 12px;border-radius:999px;background:var(--candy);color:#3b2430;font-size:13px;font-weight:600}
 .phones video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:24px;border:6px solid #1c1116;background:#1c1116;box-shadow:0 24px 50px -18px rgba(0,0,0,.6)}
 .phones figcaption{margin-top:10px;font-size:14px;color:#d9c2cc}
 .phones figure:nth-child(2){margin-top:44px}
 @media(max-width:860px){.collab{grid-template-columns:minmax(0,1fr)}.phones figure:nth-child(2){margin-top:0}}
+.bendband .collab{grid-template-columns:minmax(0,1fr)}.bendband .collab>div:first-child{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:clamp(24px,4vw,56px);align-items:start}.bendband .collab>div:first-child>.kicker,.bendband .collab>div:first-child>h3,.bendband .collab>div:first-child>.claim,.bendband .collab>div:first-child>p{grid-column:1}.bendband .collab>div:first-child>.big,.bendband .collab>div:first-child>.made,.bendband .collab>div:first-child>.btn{grid-column:2}.bendband .collab>div:first-child>.big{grid-row:1/span 3;align-self:end}.bendband .collab>div:first-child>.btn{justify-self:start}.bendband .phones{gap:clamp(14px,2.4vw,28px)}.bendband .phones figure:nth-child(2){margin-top:0}.bendband .phones figcaption{font-size:15px}@media(max-width:860px){.bendband .collab>div:first-child{display:block}}
+@media(max-width:620px){.phones{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:min(62vw,240px);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.phones figure{scroll-snap-align:start}}
 </style>
 <section class="band workhead" id="work">
   <div class="wrap">
@@ -238,6 +240,8 @@ nav .btn{flex:none}
           <figcaption>Mobility vs flexibility · 1,622 likes · 847 shares</figcaption></figure>
         <figure><span class="chip">28.2K views</span><video src="videos/bend-warm-up.mp4" poster="videos/bend-warm-up.jpg" controls playsinline preload="none"></video>
           <figcaption>With vs without a warm-up · 687 likes · 524 shares</figcaption></figure>
+        <figure><span class="chip">In-app routine</span><video src="videos/bend-ai-routine.mp4" poster="videos/bend-ai-routine.jpg" controls playsinline preload="none"></video>
+          <figcaption>Using AI for a custom flexibility routine: the app literally integrated into my real-life training</figcaption></figure>
       </div>
     
   </div>
